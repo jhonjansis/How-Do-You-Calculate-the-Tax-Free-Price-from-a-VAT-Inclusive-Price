@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How Do You Calculate the Tax-Free Price from a VAT-Inclusive Price?</title>
+
+    <meta name="description" content="Learn how to calculate the price without VAT in Finland. Discover the VAT removal formula, Finnish VAT rates, practical examples and calculation tips.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f7f6;
+            color: #344054;
+            line-height: 1.8;
+            padding: 30px 15px;
+        }
+
+        .article-container {
+            max-width: 950px;
+            margin: auto;
+            background: #ffffff;
+            padding: 45px;
+            border-radius: 16px;
+            box-shadow: 0 8px 35px rgba(0, 0, 0, 0.06);
+        }
+
+        h1 {
+            color: #123f36;
+            font-size: 36px;
+            line-height: 1.3;
+            margin-bottom: 25px;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #176b56;
+            font-size: 25px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2eee9;
+        }
+
+        h3 {
+            color: #245c4d;
+            font-size: 19px;
+            margin-top: 22px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 17px;
+            font-size: 16px;
+        }
+
+        ul {
+            margin: 12px 0 22px 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #16846b;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        strong {
+            color: #244c40;
+        }
+
+        .example-box {
+            background: #f0f8f5;
+            border-left: 5px solid #239875;
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .formula-box {
+            background: #e9f5f0;
+            color: #164e3d;
+            padding: 22px;
+            text-align: center;
+            border-radius: 10px;
+            font-size: 19px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 350px;
+        }
+
+        th {
+            background: #176b56;
+            color: white;
+            padding: 14px;
+            text-align: left;
+        }
+
+        td {
+            padding: 13px 14px;
+            border-bottom: 1px solid #e5eae8;
+        }
+
+        tr:nth-child(even) {
+            background: #f4f9f7;
+        }
+
+        .faq-item {
+            padding: 18px 20px;
+            background: #f6faf8;
+            border: 1px solid #e4eee9;
+            border-radius: 9px;
+            margin-bottom: 15px;
+        }
+
+        .faq-item h3 {
+            margin-top: 0;
+            color: #176b56;
+        }
+
+        .conclusion {
+            background: #edf7f2;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 12px;
+            }
+
+            .article-container {
+                padding: 22px 17px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="article-container">
+
+    <article>
+
+        <h1>How Do You Calculate the Tax-Free Price from a VAT-Inclusive Price?</h1>
+
+        <img
+            class="featured-image"
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMVpRHi0SRALM1KZHMnGmX79LcbWPXtLPDxiD24FvEYuur1BfUmUtTyRl9myKruily6w17WleuCa4L816WPOAOlfx0nVGCxP6Sw9GYNQv0kQKsO-yrqOTIa_RkUOx8oSGV4PTPWQYtITLTbk9LOeEKO_eSOVVyctDB_0FvQZQMNy3RQlDcPNUurtzZzC0b/w619-h358/d61cd62d-0981-44de-bd44-80f9015c8c87.png"
+            alt="How to calculate the price without VAT from a VAT-inclusive price"
+            loading="lazy"
+        >
+
+        <p>When you purchase a product or service in Finland, the displayed price usually includes Value Added Tax (VAT), known as ALV in Finnish. If you want to find out the original price without VAT, you need to remove the VAT amount from the total price.</p>
+
+        <p>Calculating the price without VAT is useful for business owners, accountants, companies and customers. It helps you understand the difference between the original price and the final price paid by the customer.</p>
+
+        <p>In this guide, we explain how VAT is removed from a price, which formula you should use, and how to calculate the tax-free amount with practical examples.</p>
+
+        <h2>1. What Is a Price Without VAT?</h2>
+
+        <p>A price without <a href="https://alv-laskuri-online.fi/miten-alv-lasketaan-pois/">Miten Alv Lasketaan</a> is the original cost of a product or service before VAT is added.</p>
+
+        <p>For example, if a product costs €100 before VAT and the applicable VAT rate is 25.5%, the customer pays €125.50 in total.</p>
+
+        <div class="example-box">
+            <strong>Example:</strong>
+            <ul>
+                <li>Original price: €100</li>
+                <li>VAT at 25.5%: €25.50</li>
+                <li>Final price: €125.50</li>
+            </ul>
+        </div>
+
+        <p>Understanding the difference between these prices makes it easier to check invoices, compare offers and manage business expenses.</p>
+
+        <h2>2. Miten lasketaan alviton hinta?</h2>
+
+        <p>The easiest way to calculate the price without VAT is to divide the VAT-inclusive price by the VAT multiplier.</p>
+
+        <h3>VAT Removal Formula</h3>
+
+        <div class="formula-box">
+            Price without VAT = Total price ÷ (1 + VAT rate / 100)
+        </div>
+
+        <p>For example, if the VAT rate is 25.5%, the multiplier is 1.255.</p>
+
+        <p>If the total price is €125.50:</p>
+
+        <div class="example-box">
+            <strong>€125.50 ÷ 1.255 = €100</strong>
+            <p>The original price without VAT is €100.</p>
+        </div>
+
+        <p>This method is useful when you already know the final price but want to find the original amount before tax.</p>
+
+        <h2>3. Miten alv lasketaan pois? Step-by-Step Guide</h2>
+
+        <p>You can remove VAT from a price by following these simple steps.</p>
+
+        <h3>Step 1: Find the Total Price</h3>
+        <p>Check the final price of the product or service, including VAT.</p>
+
+        <h3>Step 2: Identify the VAT Rate</h3>
+        <p>Find out which VAT percentage applies to the product or service.</p>
+
+        <h3>Step 3: Calculate the VAT Multiplier</h3>
+        <p>Convert the VAT percentage into a decimal and add 1.</p>
+
+        <div class="example-box">
+            <strong>25.5% VAT = 1.255</strong>
+        </div>
+
+        <h3>Step 4: Divide the Total Price</h3>
+        <p>Divide the VAT-inclusive price by the VAT multiplier.</p>
+
+        <h3>Step 5: Check the Result</h3>
+        <p>The result is the original price without VAT.</p>
+
+        <div class="example-box">
+            <strong>Example:</strong>
+            <p>Suppose a service costs €251, including 25.5% VAT.</p>
+            <ul>
+                <li>Total price: €251</li>
+                <li>VAT multiplier: 1.255</li>
+                <li>Calculation: 251 ÷ 1.255</li>
+                <li>Price without VAT: €200</li>
+                <li>VAT amount: €51</li>
+            </ul>
+        </div>
+
+        <h2>4. How to Calculate the VAT Amount from a Total Price</h2>
+
+        <p>Sometimes you may only want to know how much VAT is included in the final price.</p>
+
+        <p>You can calculate it by subtracting the price without VAT from the total price.</p>
+
+        <div class="formula-box">
+            VAT Amount = Total Price − Price Without VAT
+        </div>
+
+        <div class="example-box">
+            <strong>Example:</strong>
+            <p>A product costs €200, including 25.5% VAT.</p>
+            <ul>
+                <li>Total price: €200</li>
+                <li>Price without VAT: €200 ÷ 1.255 = €159.36</li>
+                <li>VAT amount: €200 − €159.36 = €40.64</li>
+            </ul>
+            <p>The VAT included in the product price is €40.64.</p>
+        </div>
+
+        <h2>5. Finnish VAT Rates in 2026</h2>
+
+        <p>Finland uses different VAT rates depending on the type of product or service.</p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>VAT Rate</th>
+                        <th>Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>25.5%</strong></td>
+                        <td>Most goods and services</td>
+                    </tr>
+                    <tr>
+                        <td><strong>13.5%</strong></td>
+                        <td>Food, restaurant services and many medicines</td>
+                    </tr>
+                    <tr>
+                        <td><strong>10%</strong></td>
+                        <td>Certain goods and services, including newspapers and magazines</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>From January 2026, the previous 14% reduced VAT rate was lowered to 13.5%. The standard VAT rate remains 25.5%.</p>
+
+        <p>Always check the correct VAT rate before calculating the price without tax.</p>
+
+        <h2>6. Practical Examples of Removing VAT from Prices</h2>
+
+        <p>Here are three simple examples showing how to calculate prices without VAT using different tax rates.</p>
+
+        <h3>Example 1: Removing 25.5% VAT</h3>
+
+        <p>Suppose a product costs €500, including VAT.</p>
+
+        <div class="example-box">
+            <strong>Calculation:</strong>
+            <p>€500 ÷ 1.255 = €398.41</p>
+            <ul>
+                <li>Price without VAT: €398.41</li>
+                <li>VAT amount: €101.59</li>
+            </ul>
+        </div>
+
+        <h3>Example 2: Removing 13.5% VAT</h3>
+
+        <p>Suppose a product costs €113.50, including VAT.</p>
+
+        <div class="example-box">
+            <strong>Calculation:</strong>
+            <p>€113.50 ÷ 1.135 = €100</p>
+            <ul>
+                <li>Price without VAT: €100</li>
+                <li>VAT amount: €13.50</li>
+            </ul>
+        </div>
+
+        <h3>Example 3: Removing 10% VAT</h3>
+
+        <p>Suppose a product costs €110, including VAT.</p>
+
+        <div class="example-box">
+            <strong>Calculation:</strong>
+            <p>€110 ÷ 1.10 = €100</p>
+            <ul>
+                <li>Price without VAT: €100</li>
+                <li>VAT amount: €10</li>
+            </ul>
+        </div>
+
+        <p>These examples show that the VAT multiplier changes depending on the applicable tax rate.</p>
+
+        <h2>7. Common Mistakes When Removing VAT</h2>
+
+        <p>Calculating VAT is simple, but people sometimes make mistakes when using the formula.</p>
+
+        <p>One common mistake is subtracting 25.5% directly from the VAT-inclusive price.</p>
+
+        <p>For example, if the total price is €125.50, simply subtracting 25.5% will give an incorrect result.</p>
+
+        <p>The correct method is to divide €125.50 by 1.255 to get €100.</p>
+
+        <p>Other common mistakes include:</p>
+
+        <ul>
+            <li>Using the wrong VAT percentage.</li>
+            <li>Confusing VAT-inclusive and VAT-exclusive prices.</li>
+            <li>Calculating the VAT multiplier incorrectly.</li>
+            <li>Rounding numbers too early.</li>
+            <li>Using outdated VAT rates.</li>
+        </ul>
+
+        <p>Using the correct formula helps you avoid calculation errors.</p>
+
+        <h2>8. When Is Calculating Prices Without VAT Useful?</h2>
+
+        <p>Knowing how to calculate prices without VAT is helpful in several situations.</p>
+
+        <h3>Business Invoices</h3>
+        <p>Business owners can check the original price and VAT amount shown on invoices.</p>
+
+        <h3>Product Pricing</h3>
+        <p>Companies can understand the actual selling price of products before VAT is added.</p>
+
+        <h3>Comparing Offers</h3>
+        <p>Comparing prices without VAT makes it easier to evaluate different business offers.</p>
+
+        <h3>Accounting</h3>
+        <p>Separating VAT from the original price helps businesses maintain accurate financial records.</p>
+
+        <h2>9. Use an Online VAT Calculator</h2>
+
+        <p>If you do not want to calculate VAT manually, an online VAT calculator can make the process easier.</p>
+
+        <p>You simply enter the total price and select the correct VAT percentage. The calculator can help you find:</p>
+
+        <ul>
+            <li>Price without VAT.</li>
+            <li>VAT amount.</li>
+            <li>Total price including VAT.</li>
+        </ul>
+
+        <p>Alv Laskuri provides useful information and calculation tools for people who want to understand Finnish VAT calculations.</p>
+
+        <p>An online calculator can save time and help reduce mistakes when checking prices or preparing financial calculations.</p>
+
+        <div class="conclusion">
+            <h2>Conclusion</h2>
+
+            <p>Calculating the price without VAT is easy when you use the correct division formula.</p>
+
+            <p>Simply divide the <a href="https://alv-laskuri-online.fi/miten-alv-lasketaan-pois/">Alv Pois Hinnasta</a> by the VAT multiplier. For example, when the VAT rate is 25.5%, divide the total price by 1.255.</p>
+
+            <p>Understanding this method helps you check invoices, compare product prices and calculate business expenses more accurately.</p>
+
+            <p>Whether you are a customer or business owner, knowing how to remove VAT from a price can make financial calculations much easier.</p>
+        </div>
+
+        <h2>Frequently Asked Questions (FAQs)</h2>
+
+        <div class="faq-item">
+            <h3>1. Miten lasketaan alviton hinta?</h3>
+            <p>You can calculate the price without VAT by dividing the total price by the VAT multiplier. For 25.5% VAT, divide the total price by 1.255.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>2. Miten alv lasketaan pois from a €100 price?</h3>
+            <p>If €100 includes 25.5% VAT, divide €100 by 1.255. The price without VAT is approximately €79.68.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>3. What is the correct formula for removing VAT?</h3>
+            <p>Price without VAT = VAT-inclusive price ÷ (1 + VAT percentage / 100).</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>4. How do you calculate the VAT amount?</h3>
+            <p>First, calculate the price without VAT. Then subtract that amount from the total price to find the VAT amount.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>5. What is the standard VAT rate in Finland in 2026?</h3>
+            <p>The standard VAT rate in Finland is 25.5%. Reduced VAT rates of 13.5% and 10% also apply to certain goods and services.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>6. Can I calculate VAT without a calculator?</h3>
+            <p>Yes. You only need the total price and the correct VAT multiplier. Divide the total price by the multiplier to find the original price.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>7. Why can't I simply subtract the VAT percentage from the total price?</h3>
+            <p>VAT is calculated based on the original price before tax, not the final price including VAT. Therefore, dividing by the VAT multiplier gives the correct result.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>8. Which tool can help calculate a price without VAT?</h3>
+            <p>An online VAT calculator can quickly calculate the original price, VAT amount and final price using the selected VAT rate.</p>
+        </div>
+
+    </article>
+
+</main>
+
+</body>
+</html>
